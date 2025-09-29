@@ -1,0 +1,22 @@
+# Node/React
+node_modules/
+dist/
+build/
+*.log
+*.cache
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.csproj.user
+
+# Env (tajne)
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db

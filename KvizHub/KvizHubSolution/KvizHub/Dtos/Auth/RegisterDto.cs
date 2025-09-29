@@ -1,0 +1,12 @@
+﻿using Microsoft.AspNetCore.Http;
+
+namespace KvizHub.Dtos.Auth
+{
+	public class RegisterDto
+	{
+		public string Username { get; set; } = default!;
+		public string Email { get; set; } = default!;
+		public string Password { get; set; } = default!;
+		public IFormFile? Avatar { get; set; }
+	}
+}

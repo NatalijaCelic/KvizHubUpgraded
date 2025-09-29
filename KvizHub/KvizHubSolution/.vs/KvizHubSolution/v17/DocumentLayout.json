@@ -1,0 +1,1030 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\controllers\\duelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\controllers\\duelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\controllers\\attemptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\controllers\\attemptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\leaderboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\leaderboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\attemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\attemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\controllers\\leaderboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\controllers\\leaderboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\quizservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\quizservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\controllers\\quizzescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\controllers\\quizzescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\quiz\\optioncreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\quiz\\optioncreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\quiz\\optiondetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\quiz\\optiondetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\quiz\\questioncreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\quiz\\questioncreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\quiz\\questiondetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\quiz\\questiondetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\quiz\\quizcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\quiz\\quizcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\quiz\\quizdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\quiz\\quizdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\quiz\\quizupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\quiz\\quizupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\quiz\\quizlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\quiz\\quizlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\domain\\duelmatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\domain\\duelmatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\domain\\attemptansweroption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\domain\\attemptansweroption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\domain\\quizattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\domain\\quizattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\domain\\attemptanswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\domain\\attemptanswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\domain\\option.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\domain\\option.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\domain\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\domain\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\domain\\quiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\domain\\quiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\data\\kvizhubdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\data\\kvizhubdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\duelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\duelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\live\\livegameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\live\\livegameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\live\\ilivegameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\live\\ilivegameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\interfaces\\iquizservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\interfaces\\iquizservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\interfaces\\ileaderboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\interfaces\\ileaderboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\interfaces\\iduelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\interfaces\\iduelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\services\\interfaces\\iattemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\services\\interfaces\\iattemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\repositories\\interfaces\\iquizrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\repositories\\interfaces\\iquizrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\repositories\\interfaces\\iduelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\repositories\\interfaces\\iduelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\repositories\\interfaces\\iattemptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\repositories\\interfaces\\iattemptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\repositories\\implementations\\quizrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\repositories\\implementations\\quizrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\repositories\\implementations\\duelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\repositories\\implementations\\duelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\repositories\\implementations\\attemptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\repositories\\implementations\\attemptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\hubs\\livehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\hubs\\livehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\users\\medto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\users\\medto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\live\\livedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\live\\livedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\leaderboard\\leaderboarddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\leaderboard\\leaderboarddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\duel\\myduelsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\duel\\myduelsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\duel\\livematchdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\duel\\livematchdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\attempts\\submitattemptdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\attempts\\submitattemptdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\attempts\\startattemptdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\attempts\\startattemptdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\dtos\\attempts\\attemptdetailsdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\dtos\\attempts\\attemptdetailsdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\migrations\\20250926230434_addduelmatches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\migrations\\20250926230434_addduelmatches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|c:\\kvizhubupgraded\\kvizhub\\kvizhubsolution\\kvizhub\\kvizhub.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{16C17E2E-5A23-46D0-9DD3-5D4A643A1FBD}|KvizHub\\KvizHub.csproj|solutionrelative:kvizhub\\kvizhub.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QuizzesController.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\QuizzesController.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Controllers\\QuizzesController.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\QuizzesController.cs",
+              "RelativeToolTip": "KvizHub\\Controllers\\QuizzesController.cs",
+              "ViewState": "AQIAABgAAACAbJmZmVkgwB8AAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T15:59:25.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "KvizHub\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAYAAAAwMzMzM5MwwA4AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:04:02.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\AuthService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\AuthService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\AuthService.cs",
+              "ViewState": "AQIAAAMAAADY/v///38pwI4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T12:34:50.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuizService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\QuizService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\QuizService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\QuizService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\QuizService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T18:43:04.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AttemptsController.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\AttemptsController.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Controllers\\AttemptsController.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\AttemptsController.cs",
+              "RelativeToolTip": "KvizHub\\Controllers\\AttemptsController.cs",
+              "ViewState": "AQIAAC8AAAAA9////38TwEIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:42:44.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LeaderboardController.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\LeaderboardController.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Controllers\\LeaderboardController.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\LeaderboardController.cs",
+              "RelativeToolTip": "KvizHub\\Controllers\\LeaderboardController.cs",
+              "ViewState": "AQIAAA4AAABA7////78kwBUAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T20:52:53.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AttemptService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\AttemptService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\AttemptService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\AttemptService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\AttemptService.cs",
+              "ViewState": "AQIAAA4AAAAAADMzMzP3v0wBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:41:17.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LeaderboardService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\LeaderboardService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\LeaderboardService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\LeaderboardService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\LeaderboardService.cs",
+              "ViewState": "AQIAAD8AAADA9v////8qwFUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T20:48:10.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DuelsController.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\DuelsController.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Controllers\\DuelsController.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\DuelsController.cs",
+              "RelativeToolTip": "KvizHub\\Controllers\\DuelsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:57:34.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\UserService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\UserService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\UserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T17:07:34.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Auth\\RegisterDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Auth\\RegisterDto.cs",
+              "ViewState": "AQIAAAEAAABoZmZmZiYwwAgAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:04:22.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Auth\\LoginDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T23:44:04.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OptionCreateDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\OptionCreateDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Quiz\\OptionCreateDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\OptionCreateDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Quiz\\OptionCreateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:39:15.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OptionDetailsDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\OptionDetailsDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Quiz\\OptionDetailsDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\OptionDetailsDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Quiz\\OptionDetailsDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:28:59.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuestionCreateDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuestionCreateDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Quiz\\QuestionCreateDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuestionCreateDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Quiz\\QuestionCreateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T16:57:12.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "QuestionDetailsDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuestionDetailsDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Quiz\\QuestionDetailsDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuestionDetailsDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Quiz\\QuestionDetailsDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:29:23.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QuizCreateDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuizCreateDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Quiz\\QuizCreateDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuizCreateDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Quiz\\QuizCreateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T18:42:48.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "QuizDetailsDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuizDetailsDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Quiz\\QuizDetailsDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuizDetailsDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Quiz\\QuizDetailsDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:30:04.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QuizUpdateDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuizUpdateDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Quiz\\QuizUpdateDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuizUpdateDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Quiz\\QuizUpdateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:10:20.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QuizListDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuizListDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Quiz\\QuizListDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Quiz\\QuizListDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Quiz\\QuizListDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T15:59:55.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DuelMatch.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\DuelMatch.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Domain\\DuelMatch.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\DuelMatch.cs",
+              "RelativeToolTip": "KvizHub\\Domain\\DuelMatch.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:49:24.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AttemptAnswerOption.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\AttemptAnswerOption.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Domain\\AttemptAnswerOption.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\AttemptAnswerOption.cs",
+              "RelativeToolTip": "KvizHub\\Domain\\AttemptAnswerOption.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:51:38.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "QuizAttempt.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\QuizAttempt.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Domain\\QuizAttempt.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\QuizAttempt.cs",
+              "RelativeToolTip": "KvizHub\\Domain\\QuizAttempt.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAABWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:51:50.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AttemptAnswer.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\AttemptAnswer.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Domain\\AttemptAnswer.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\AttemptAnswer.cs",
+              "RelativeToolTip": "KvizHub\\Domain\\AttemptAnswer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:51:29.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Option.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\Option.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Domain\\Option.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\Option.cs",
+              "RelativeToolTip": "KvizHub\\Domain\\Option.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:52:00.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\Question.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Domain\\Question.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\Question.cs",
+              "RelativeToolTip": "KvizHub\\Domain\\Question.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:39:30.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Quiz.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\Quiz.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Domain\\Quiz.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Domain\\Quiz.cs",
+              "RelativeToolTip": "KvizHub\\Domain\\Quiz.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:00:50.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "KvizHubDbContext.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Data\\KvizHubDbContext.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Data\\KvizHubDbContext.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Data\\KvizHubDbContext.cs",
+              "RelativeToolTip": "KvizHub\\Data\\KvizHubDbContext.cs",
+              "ViewState": "AQIAAAAAAACAmZmZmdkhwBMAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:50:09.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Program.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Program.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Program.cs",
+              "RelativeToolTip": "KvizHub\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAKwAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:47:12.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\appsettings.json",
+              "RelativeDocumentMoniker": "KvizHub\\appsettings.json",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\appsettings.json",
+              "RelativeToolTip": "KvizHub\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-29T14:40:40.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Mapping\\MappingProfile.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "KvizHub\\Mapping\\MappingProfile.cs",
+              "ViewState": "AQIAAAIAAAAAMzMzMzMLwBAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T17:05:34.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DuelService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\DuelService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\DuelService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\DuelService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\DuelService.cs",
+              "ViewState": "AQIAADUAAABAzMzMzEwdwD8AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:56:28.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LiveGameService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Live\\LiveGameService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\Live\\LiveGameService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Live\\LiveGameService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\Live\\LiveGameService.cs",
+              "ViewState": "AQIAAGYBAAAAcmZmZqYhwHoBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:53:45.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ILiveGameService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Live\\ILiveGameService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\Live\\ILiveGameService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Live\\ILiveGameService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\Live\\ILiveGameService.cs",
+              "ViewState": "AQIAADsAAAAA0MzMzMzsv0QAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:52:53.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T17:06:44.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IQuizService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\IQuizService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\Interfaces\\IQuizService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\IQuizService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\Interfaces\\IQuizService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:10:48.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ILeaderboardService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\ILeaderboardService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\Interfaces\\ILeaderboardService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\ILeaderboardService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\Interfaces\\ILeaderboardService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T20:47:30.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IDuelService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\IDuelService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\Interfaces\\IDuelService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\IDuelService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\Interfaces\\IDuelService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:55:47.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T12:50:47.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IAttemptService.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\IAttemptService.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Services\\Interfaces\\IAttemptService.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Services\\Interfaces\\IAttemptService.cs",
+              "RelativeToolTip": "KvizHub\\Services\\Interfaces\\IAttemptService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:40:34.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "KvizHub\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T23:49:10.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IDuelRepository.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Interfaces\\IDuelRepository.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Repositories\\Interfaces\\IDuelRepository.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Interfaces\\IDuelRepository.cs",
+              "RelativeToolTip": "KvizHub\\Repositories\\Interfaces\\IDuelRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:53:27.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IAttemptRepository.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Interfaces\\IAttemptRepository.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Repositories\\Interfaces\\IAttemptRepository.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Interfaces\\IAttemptRepository.cs",
+              "RelativeToolTip": "KvizHub\\Repositories\\Interfaces\\IAttemptRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:38:35.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "QuizRepository.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Implementations\\QuizRepository.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Repositories\\Implementations\\QuizRepository.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Implementations\\QuizRepository.cs",
+              "RelativeToolTip": "KvizHub\\Repositories\\Implementations\\QuizRepository.cs",
+              "ViewState": "AQIAABYAAADAyszMzEwrwCEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:52:28.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DuelRepository.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Implementations\\DuelRepository.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Repositories\\Implementations\\DuelRepository.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Implementations\\DuelRepository.cs",
+              "RelativeToolTip": "KvizHub\\Repositories\\Implementations\\DuelRepository.cs",
+              "ViewState": "AQIAAAgAAAAQMzMzM7MqwAwAAABXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:54:00.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AttemptRepository.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Implementations\\AttemptRepository.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Repositories\\Implementations\\AttemptRepository.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Implementations\\AttemptRepository.cs",
+              "RelativeToolTip": "KvizHub\\Repositories\\Implementations\\AttemptRepository.cs",
+              "ViewState": "AQIAAAYAAADA//////8gwB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:39:37.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "LiveHub.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Hubs\\LiveHub.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Hubs\\LiveHub.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Hubs\\LiveHub.cs",
+              "RelativeToolTip": "KvizHub\\Hubs\\LiveHub.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAALUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:05:00.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IQuizRepository.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Interfaces\\IQuizRepository.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Repositories\\Interfaces\\IQuizRepository.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Repositories\\Interfaces\\IQuizRepository.cs",
+              "RelativeToolTip": "KvizHub\\Repositories\\Interfaces\\IQuizRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:46:10.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MeDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Users\\MeDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Users\\MeDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Users\\MeDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Users\\MeDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T17:05:12.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LiveDtos.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Live\\LiveDtos.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Live\\LiveDtos.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Live\\LiveDtos.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Live\\LiveDtos.cs",
+              "ViewState": "AQIAADIAAAAAzczMzIw7wIcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:51:21.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "LeaderboardDtos.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Leaderboard\\LeaderboardDtos.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Leaderboard\\LeaderboardDtos.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Leaderboard\\LeaderboardDtos.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Leaderboard\\LeaderboardDtos.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T20:46:36.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "MyDuelSummaryDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Duel\\MyDuelSummaryDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Duel\\MyDuelSummaryDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Duel\\MyDuelSummaryDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Duel\\MyDuelSummaryDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:54:59.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "LiveMatchDetailsDto.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Duel\\LiveMatchDetailsDto.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Duel\\LiveMatchDetailsDto.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Duel\\LiveMatchDetailsDto.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Duel\\LiveMatchDetailsDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T00:08:20.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "StartAttemptDtos.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Attempts\\StartAttemptDtos.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Attempts\\StartAttemptDtos.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Attempts\\StartAttemptDtos.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Attempts\\StartAttemptDtos.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:37:34.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AttemptDetailsDtos.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Attempts\\AttemptDetailsDtos.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Attempts\\AttemptDetailsDtos.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Attempts\\AttemptDetailsDtos.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Attempts\\AttemptDetailsDtos.cs",
+              "ViewState": "AQIAACEAAAAA7v/////Xvy0AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T20:28:40.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "SubmitAttemptDtos.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Attempts\\SubmitAttemptDtos.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Dtos\\Attempts\\SubmitAttemptDtos.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Dtos\\Attempts\\SubmitAttemptDtos.cs",
+              "RelativeToolTip": "KvizHub\\Dtos\\Attempts\\SubmitAttemptDtos.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:37:59.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "KvizHub\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T17:08:11.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "20250926230434_AddDuelMatches.cs",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Migrations\\20250926230434_AddDuelMatches.cs",
+              "RelativeDocumentMoniker": "KvizHub\\Migrations\\20250926230434_AddDuelMatches.cs",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\Migrations\\20250926230434_AddDuelMatches.cs",
+              "RelativeToolTip": "KvizHub\\Migrations\\20250926230434_AddDuelMatches.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAABqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T23:04:34.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "KvizHub.http",
+              "DocumentMoniker": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\KvizHub.http",
+              "RelativeDocumentMoniker": "KvizHub\\KvizHub.http",
+              "ToolTip": "C:\\KvizHubUpgraded\\KvizHub\\KvizHubSolution\\KvizHub\\KvizHub.http",
+              "RelativeToolTip": "KvizHub\\KvizHub.http",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-22T15:48:51.194Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
