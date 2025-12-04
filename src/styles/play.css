@@ -1,0 +1,23 @@
+.ans {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: #fff;
+}
+
+.ans--picked { box-shadow: inset 0 0 0 2px rgba(0,0,0,0.03); }
+
+.ans--correct {
+  border-color: #20c997;
+  background: #e9fbf5;
+}
+
+.ans--wrong {
+  border-color: #e55353;
+  background: #fdecec;
+}
+
+.ans--empty {
+  color: #999;
+  font-style: italic;
+}

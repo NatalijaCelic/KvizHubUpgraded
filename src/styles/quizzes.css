@@ -1,0 +1,39 @@
+.quizzes-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.quiz-card .badge {
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+
+.quiz-card .card-title {
+  font-weight: 600;
+}
+
+.quizlist-bg {
+  --bg1: #90aef4;  
+  --bg2: #eef3ff;
+
+  background:
+    radial-gradient(1000px 480px at -10% 0%, var(--bg2) 0%, transparent 55%),
+    radial-gradient(900px 420px at 110% -10%, var(--bg2) 0%, transparent 55%),
+    linear-gradient(180deg, var(--bg1), #ffffff);
+}
+
+.quizlist-title {
+  color: #274690;
+  font-weight: 800;
+}
+
+.filter-card {
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: 14px;
+}
+
+.bg-white\/80 { background: rgba(255,255,255,0.8) !important; }
+
+.quizzes-grid { margin-top: 8px; }

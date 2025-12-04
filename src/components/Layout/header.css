@@ -1,0 +1,180 @@
+/* ===== Tema (plave nijanse) ===== */
+:root {
+  --brand-700: #203769;       /* glavna plava (za naslov) */
+  --brand-600: #3b82f6;
+  --brand-500: #5b9bff;
+
+  --header-bg: #d9e1f0;       /* suptilna, ne presvijetla plava */
+  --header-border: rgba(30, 58, 138, 0.15); /* mekana linija ispod */
+}
+
+/* Header pozadina + donja linija */
+.app-header {
+  background: var(--header-bg);
+}
+
+.app-header.border-bottom {
+  border-bottom-color: var(--header-border) !important;
+}
+
+/* ==== Logo stil za "KvizHub" ==== */
+.app-header .brand {
+  font-family: "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.8rem, 1.1rem + 1.6vw, 2.4rem);
+  letter-spacing: 0.2px;
+  line-height: 1;
+
+  /* diskretan gradijent kroz tekst (logo vibe) */
+  background: linear-gradient(90deg, var(--brand-700), #00a3ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  /* malo “presence”-a */
+  text-shadow: 0 0.5px 0 rgba(0,0,0,0.05);
+  transition: transform 120ms ease;
+}
+
+.app-header .brand:hover {
+  transform: translateY(-1px);
+}
+
+/* Dugme korisnika – blagi kontrast na plavoj podlozi */
+.header-user-btn {
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+.header-avatar {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+}
+
+.header-avatar.fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #e9ecef;
+  color: #495057;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+@media (min-width: 992px) {
+  .app-header .container {
+    padding-top: 8px;   
+    padding-bottom: 8px;
+  }
+}
+
+/* ===== User chip (avatar + ime) ===== */
+.user-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 9999px;
+
+  background: rgba(255, 255, 255, 0.9);                  /* čitljivo na plavom headeru */
+  border: 1px solid rgba(32, 55, 105, 0.12);             /* suptilna linija */
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  color: #1f2937;
+
+  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+}
+
+.user-chip:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  background: rgba(255,255,255,0.96);
+}
+
+.user-chip:focus-visible {
+  outline: none;
+  box-shadow:
+    0 6px 16px rgba(0,0,0,0.08),
+    0 0 0 3px rgba(59,130,246,0.25); /* fokus ring u brand tonu */
+}
+
+.user-chip.is-open .chev {
+  transform: rotate(180deg);
+}
+
+.user-chip .avatar {
+  width: 40px; height: 40px; border-radius: 50%;
+  object-fit: cover; flex: 0 0 auto;
+  border: 1px solid rgba(32, 55, 105, 0.1);
+}
+
+.user-chip .avatar.fallback {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: #e9efff; color: var(--brand-700); font-weight: 700;
+}
+
+.user-chip .name {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.user-chip .chev {
+  opacity: 0.65;
+  transition: transform 150ms ease, opacity 120ms ease;
+}
+
+/* ===== Dropdown meni ===== */
+.user-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 240px;
+  padding: 8px;
+
+  background: rgba(255, 255, 255, 0.85);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(32, 55, 105, 0.14);
+  border-radius: 14px;
+  box-shadow:
+    0 20px 40px rgba(23, 37, 84, 0.18),
+    0 2px 8px rgba(23, 37, 84, 0.08);
+  z-index: 50;
+}
+
+.menu-item {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  color: #0f172a;
+  font-weight: 500;
+  padding: 10px 12px;
+  border-radius: 10px;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.menu-item:hover {
+  background: linear-gradient(0deg, rgba(59,130,246,0.10), rgba(59,130,246,0.10));
+  color: var(--brand-700);
+}
+
+.menu-item:active {
+  background: rgba(59,130,246,0.18);
+}
+
+.menu-item.danger {
+  color: #b91c1c;
+}
+.menu-item.danger:hover { background: rgba(239, 68, 68, 0.10); }
+
+.menu-sep {
+  height: 1px;
+  margin: 6px 4px;
+  background: linear-gradient(to right, transparent, rgba(32,55,105,0.18), transparent);
+}
+
+@media (min-width: 992px) {
+  .app-header .container { padding-top: 6px; padding-bottom: 6px; }
+}
